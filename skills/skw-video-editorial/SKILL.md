@@ -1,6 +1,6 @@
 ---
 name: skw-video-editorial
-description: Design story-led audiovisual briefs, case films, demo reels, institutional videos, event aftermovies, employer-branding pieces, image-bank productions, sales campaigns, and recurring performance bulletins. Use when an agent must define the business outcome, audience transformation, narrative beats, decupagem, footage-selection criteria, edit rhythm, lettering, sound design, continuity, or a Palmier Pro assembly plan.
+description: Design story-led audiovisual briefs, case films, demo reels, social brand manifestos, editorial content, institutional videos, event aftermovies, employer-branding pieces, image-bank productions, sales campaigns, and recurring performance bulletins. Use when an agent must define the business outcome, audience transformation, narrative beats, decupagem, footage-selection criteria, edit rhythm, lettering, sound design, continuity, or a Palmier Pro assembly plan.
 ---
 
 # SKW Video Editorial
@@ -10,6 +10,7 @@ Turn a business outcome into a narrative and then into an executable edit. Treat
 ## Workflow
 
 1. Identify the video family in [video-types.md](references/video-types.md).
+   For identity-led social content, also read [social-brand-manifesto.md](references/social-brand-manifesto.md).
 2. Define the audience's initial state, intended final state, and observable business outcome.
 3. Select a story spine and write a beat map using [storytelling.md](references/storytelling.md).
 4. Convert each beat into shot duties with [decupagem.md](references/decupagem.md).
@@ -18,7 +19,7 @@ Turn a business outcome into a narrative and then into an executable edit. Treat
 7. Translate the plan into Palmier Pro operations with [palmier-pro.md](references/palmier-pro.md).
 8. Validate narrative, continuity, diversity, and delivery with [quality-control.md](references/quality-control.md).
 
-Use [brief-template.md](assets/brief-template.md) before media selection. Use [shot-plan-template.md](assets/shot-plan-template.md) for decupagem and [edit-map-template.md](assets/edit-map-template.md) before timeline assembly.
+Use [brief-template.md](assets/brief-template.md) before media selection. For identity-led social content, start from [social-manifesto-template.md](assets/social-manifesto-template.md). Use [shot-plan-template.md](assets/shot-plan-template.md) for decupagem and [edit-map-template.md](assets/edit-map-template.md) before timeline assembly.
 
 ## Editorial invariants
 

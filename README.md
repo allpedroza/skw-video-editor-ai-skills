@@ -2,7 +2,7 @@
 
 An open editorial system for agents working with real footage in [Palmier Pro](https://github.com/palmier-io/palmier-pro) or another nonlinear editor.
 
-The first skill, `skw-video-editorial`, connects business outcomes to storytelling, beat maps, decupagem, footage selection, contemporary edit rhythm, lettering, sound design, continuity, and quality control.
+The first skill, `skw-video-editorial`, connects business outcomes to storytelling, beat maps, decupagem, footage selection, contemporary edit rhythm, lettering, sound design, social brand manifestos, continuity, and quality control.
 
 ## Install
 
@@ -32,10 +32,12 @@ skills/skw-video-editorial/
 │   ├── rhythm-lettering.md
 │   ├── sound-design.md
 │   ├── palmier-pro.md
+│   ├── social-brand-manifesto.md
 │   └── quality-control.md
 └── assets/
     ├── brief-template.md
     ├── shot-plan-template.md
+    ├── social-manifesto-template.md
     └── edit-map-template.md
 ```
 

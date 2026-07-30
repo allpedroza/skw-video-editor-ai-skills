@@ -5,6 +5,7 @@ Choose the closest family, then adapt it to the real objective.
 | Family | Primary outcome | Narrative engine | Useful evidence | Common failure |
 |---|---|---|---|---|
 | Demo reel / site hero | Create desire and qualify the producer | Range → disruption → point of view → consequence | Client diversity, craft range, human response | Pretty montage with no proposition |
+| Social brand manifesto | Make a point of view recognizable and culturally relevant | Signature → proposition → proof constellation → human truth → sign-off | People, process, work, artifacts, language system | Motion-design moodboard without an argument |
 | Case film | Prove strategic and execution value | Need → tension → audiovisual idea → execution → change → proof | Result, testimony, artifact, audience behavior | Retrospective chronology without conflict |
 | Event aftermovie | Extend experience and trigger participation | Anticipation → arrival → escalation → collective peak → residue | Scale, reactions, rituals, sensory detail | Random highlights over continuous music |
 | Employer branding | Strengthen belonging and culture | Individual truth → shared behavior → collective identity | Employees acting, collaborating, celebrating | Executives describing culture abstractly |
